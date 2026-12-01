@@ -1,0 +1,162 @@
+{
+  "heading": "G6_Profit Percentage and Loss Percentage",
+  "topics": [
+    {
+      "heading": "Profit Percentage and Loss Percentage",
+      "questions": [
+
+  
+  {
+    "questionNo": 1,
+    "question": ["Unless a question specifically states otherwise, which value <b>always</b> goes in the <b>missing box</b> when calculating <b>profit percentage</b> or <b>loss percentage</b>?"],
+    "options": ["Selling Price", "Cost Price", "Total Sales", "Clearance Price"],
+    "answer": 1,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Look at the <b>percentage bar model</b> shown above. A store sells an item for <b>75%</b> of its original <b>cost price</b>. What <b>percentage loss</b> did the store make?"],
+    "options": ["75% loss", "25% profit", "25% loss", "175% loss"],
+    "answer": 2,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["A wooden bird feeder costs <b>$50</b> to build and is sold for <b>$60</b>. What is the <b>profit</b> as a percentage of the <b>cost price</b>?"],
+    "options": ["10%", "20%", "25%", "60%"],
+    "answer": 1,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["A sports shop buys a pair of rugby boots for <b>$60</b> and sells them for <b>$75</b>. The <b>profit</b> as a percentage of the <b>cost price</b> is <b>______%</b>."],
+    "input": [""],
+    "answer": ["25"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["A used motorbike is bought for <b>$5000</b> and sold one year later for <b>$3750</b>. What is the <b>loss</b> as a percentage of the <b>cost price</b>?"],
+    "options": ["15%", "20%", "25%", "75%"],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["A drawing tablet is bought for <b>$800</b> and sold two years later for <b>$560</b>. The <b>loss</b> as a percentage of the <b>cost price</b> is <b>______%</b>."],
+    "input": [""],
+    "answer": ["30"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["Look at the <b>two winter items</b> sold by a boutique above. Which item earned the <b>higher profit percentage</b> on its <b>cost price</b>?"],
+    "options": [
+      "Winter Coat, because $20 is more money than $10.",
+      "Woollen Scarf, because 40% profit is higher than 25% profit.",
+      "Winter Coat, because 40% profit is higher than 25% profit.",
+      "Both items earned the exact same profit percentage."
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["Look at the <b>two clearance swim items</b> shown above. Which item suffered the <b>greater loss percentage</b> on its <b>cost price</b>?"],
+    "options": [
+      "Wetsuit, because $20 is a bigger dollar loss than $5.",
+      "Swimming Goggles, because 25% loss is greater than 20% loss.",
+      "Wetsuit, because 25% loss is greater than 20% loss.",
+      "Both items suffered the exact same loss percentage."
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/16.png"
+  },
+ {
+  "questionNo": 9,
+  "question": ["A luggage shop buys school backpacks for <b>$30</b> each and sells them for <b>$40</b> each. What is the <b>profit</b> as a percentage of the <b>selling price</b>?"],
+  "options": [
+    "10%",
+    "25%",
+    "30%",
+    [{ "fraction": { "whole": "33", "numerator": "1", "denominator": "3" } }, "%"]
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 10,
+    "question": ["A computer retailer buys wireless keyboards at a wholesale price of <b>$120</b> each and sells them at a <b>profit</b> of <b>$80</b> each. The <b>gain</b> as a percentage of the <b>selling price</b> is <b>______%</b>."],
+    "input": [""],
+    "answer": ["40"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["A fruit shop buys red apples at <b>$4.00</b> a dozen and sells them at <b>45 cents ($0.45)</b> each. What is the <b>profit</b> as a percentage of the <b>cost price</b>?"],
+    "options": ["20%", "25%", "30%", "35%"],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["A market stall buys kiwi fruits at <b>$4.80</b> a dozen and sells them at <b>50 cents ($0.50)</b> each. The <b>profit</b> as a percentage of the <b>cost price</b> is <b>______%</b>."],
+    "input": [""],
+    "answer": ["25"]
+  },
+{
+  "questionNo": 13,
+  "question": [
+    "A gift shop buys chocolate hampers for <b>$45</b> each and sells them to gain <b>",
+    { "fraction": { "whole": "33", "numerator": "1", "denominator": "3" } },
+    "%</b> on the <b>cost price</b>. What is the <b>selling price</b> of one hamper?"
+  ],
+  "options": ["$55", "$58", "$60", "$65"],
+  "answer": 2,
+  "image": "./assests/images/question/17.png"
+},
+  {
+    "questionNo": 14,
+    "question": ["A camping gear store buys waterproof raincoats for <b>$120</b> each. At the end of winter, the store clears the remaining raincoats at a <b>loss</b> of <b>15%</b> on the <b>cost price</b>. The <b>selling price</b> of one raincoat is <b>$______</b>."],
+    "input": [""],
+    "answer": ["102"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["A kitchenware retailer sells an espresso coffee machine for <b>$520</b>, making a <b>profit</b> of <b>30%</b> on the <b>cost price</b>. What was the <b>cost price</b> of the coffee machine?"],
+    "options": ["$364", "$390", "$400", "$490"],
+    "answer": 2,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["By selling a digital music keyboard for <b>$300</b>, a music store makes a <b>20% profit</b> on the <b>cost price</b>. The store originally bought the keyboard for <b>$______</b>."],
+    "input": [""],
+    "answer": ["250"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["Noah sells his used camera drone for <b>$320</b>, making a <b>20% loss</b> on the original <b>cost price</b>. What was the original <b>cost price</b> of the drone?"],
+    "options": ["$384", "$400", "$340", "$420"],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["Ruby sells her electric scooter for <b>$405</b>, making a <b>10% loss</b> on the original <b>cost price</b>. The original <b>cost price</b> of the electric scooter was <b>$______</b>."],
+    "input": [""],
+    "answer": ["450"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["A sports store sells a tennis racquet for <b>$160</b>, making a <b>20% loss</b> on the <b>cost price</b>. At what price should the store sell the racquet to make a <b>25% profit</b> on the <b>cost price</b>?"],
+    "options": ["$220", "$240", "$250", "$260"],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["A camping store sells a solar lantern for <b>$64</b>, making a <b>20% loss</b> on the <b>cost price</b>. To make a <b>30% profit</b> on the <b>cost price</b> instead, the store must sell the lantern for <b>$______</b>."],
+    "input": [""],
+    "answer": ["104"]
+  }
+
+
+
+      ]
+    }
+  ]
+}
